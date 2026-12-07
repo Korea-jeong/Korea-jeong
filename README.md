@@ -30,8 +30,8 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Korea-jeong&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Korea-jeong&layout=compact&theme=tokyonight&hide_border=true" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Korea-jeong&theme=tokyonight" height="165" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Korea-jeong&theme=tokyonight" height="165" />
 
 [![Streak](https://streak-stats.demolab.com?user=Korea-jeong&theme=tokyonight&hide_border=true)](https://github.com/Korea-jeong)
 
